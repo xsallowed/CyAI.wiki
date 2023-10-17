@@ -1,6 +1,7 @@
 Welcome to the CyAI wiki!
 
 **# Introduction**
+
 In recent months, there has been a notable surge in interest surrounding artificial intelligence and machine learning. Virtually every industry is recognizing the potential of machine learning in their daily operations, with many organizations viewing it as a catalyst for future growth. My professional background is in cyber threat detection and response, and I've been actively involved in harnessing cybersecurity's potential using AI and machine learning since 2017. It's worth noting that the adoption of AI in cybersecurity has been relatively slow, and there is a shortage of readily available solutions that live up to their promises.
 
 While significant research efforts have been devoted to this field, numerous projects have yielded promising outcomes. Nevertheless, there is still a need to fully comprehend their significance, evaluate these resources in the context of specific use cases, and steer the development of these resources towards more practical and effective solutions. This repository has been established to pinpoint and deliberate upon these use cases.
